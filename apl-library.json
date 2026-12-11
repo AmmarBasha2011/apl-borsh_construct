@@ -1,0 +1,20 @@
+{
+  "name": "borsh_construct",
+  "package": "borsh-construct",
+  "version": "1.0.0",
+  "title": "مكتبة borsh_construct للغة APL",
+  "description": "مكتبة borsh_construct للغة APL. كلمات عربية للغة APL تلف حزمة borsh_construct.",
+  "entry": "borsh_construct_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "borsh-construct"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "borsh_construct"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-borsh_construct"
+}
